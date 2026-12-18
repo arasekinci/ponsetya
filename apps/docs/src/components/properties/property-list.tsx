@@ -7,7 +7,10 @@ export function PropertyList({ children, ...rest }: PropertyListProps) {
     <dl>
       {React.Children.map(children, (child) => {
         if (React.isValidElement(child) && child.type === Property) {
-          return React.cloneElement(child, { ...rest, ...child.props })
+          return React.cloneElement(child, {
+            ...rest,
+            ...(child.props as object),
+          })
         }
 
         return child
