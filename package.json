@@ -26,7 +26,7 @@
     "lefthook": "^2.2.2",
     "publint": "^0.3.25",
     "turbo": "^2.11.8",
-    "typescript": "^5.3.3"
+    "typescript": "^7.0.2"
   },
   "private": true,
   "packageManager": "bun@1.4.3",
