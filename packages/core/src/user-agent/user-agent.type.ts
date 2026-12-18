@@ -13,20 +13,9 @@ export type UserAgentBrowser =
   | 'Unknown'
 
 export type UserAgentEngine =
-  | 'Gecko'
-  | 'WebKit'
-  | 'Presto'
-  | 'Trident'
-  | 'Blink'
-  | 'Unknown'
+  'Gecko' | 'WebKit' | 'Presto' | 'Trident' | 'Blink' | 'Unknown'
 
 export type UserAgentOperatingSystem =
-  | 'Android'
-  | 'iOS'
-  | 'Linux'
-  | 'MacOS'
-  | 'Pardus'
-  | 'Windows'
-  | 'Unknown'
+  'Android' | 'iOS' | 'Linux' | 'MacOS' | 'Pardus' | 'Windows' | 'Unknown'
 
 export type UserAgentDevice = 'Mobile' | 'Tablet' | 'Computer' | 'Unknown'
