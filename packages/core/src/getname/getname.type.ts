@@ -8,4 +8,8 @@ export type ErrorNameType =
   | 'error URIError'
 
 export type NameType =
-  ErrorNameType | 'integer Number' | 'integer BigInt' | 'string String' | string
+  | ErrorNameType
+  | 'integer Number'
+  | 'integer BigInt'
+  | 'string String'
+  | string

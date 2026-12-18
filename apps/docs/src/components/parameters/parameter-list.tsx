@@ -7,10 +7,7 @@ export function ParameterList({ children, ...rest }: ParameterListProps) {
     <dl>
       {React.Children.map(children, (child) => {
         if (React.isValidElement(child) && child.type === Parameter) {
-          return React.cloneElement(child, {
-            ...rest,
-            ...(child.props as object),
-          })
+          return React.cloneElement(child, { ...rest, ...child.props })
         }
 
         return child
