@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "next": "^16.5.1",
-    "nextra": "^2.13.4",
+    "nextra": "^4.6.1",
     "nextra-theme-docs": "^2.13.4",
     "react": "^19",
     "react-dom": "^19"
