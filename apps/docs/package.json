@@ -9,7 +9,7 @@
     "type-check": "bun check"
   },
   "dependencies": {
-    "next": "^15.5.27",
+    "next": "^16.5.1",
     "nextra": "^2.13.4",
     "nextra-theme-docs": "^2.13.4",
     "react": "^19",
