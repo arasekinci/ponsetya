@@ -20,13 +20,13 @@
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/types": "^21",
     "@happy-dom/global-registrator": "^21.0.4",
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
     "bunup": "^0.16.32",
     "lefthook": "^2.3.3",
     "publint": "^0.3.25",
     "turbo": "^2.11.14",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "private": true,
   "packageManager": "bun@1.4.3",
